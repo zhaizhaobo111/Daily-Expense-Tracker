@@ -1,0 +1,15 @@
+[project]
+name = "expense_tracker"
+version = "1.0.0"
+description = "个人记账本 - 微信账单解析与管理"
+requires-python = ">=3.10"
+dependencies = [
+    "flet>=0.85.0",
+    "pandas>=2.0.0",
+    "openpyxl>=3.1.0",
+]
+
+[tool.flet]
+org = "com.expense.tracker"
+product = "记账本"
+company = "ExpenseTracker"
